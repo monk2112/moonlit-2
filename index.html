@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MoonLit Magic | Metaphysical Crystal Shop &amp; Psychic Readings in Las Vegas, NV</title>
+<meta name="description" content="MoonLit Magic is a woman-owned metaphysical crystal shop in Las Vegas, NV offering ethically sourced crystals, candles, incense, tarot &amp; oracle decks, herbs, energy healing, Reiki sessions, and psychic readings near the Las Vegas Strip.">
+<meta name="keywords" content="crystal shop Las Vegas, metaphysical store Las Vegas, tarot reading Las Vegas, psychic readings Las Vegas, Reiki healing Las Vegas, candles and incense Las Vegas, witchy shop Las Vegas, crystals near me, spiritual shop West Sahara, energy healing Las Vegas">
+<meta property="og:title" content="MoonLit Magic — Metaphysical Crystal Shop &amp; Readings, Las Vegas">
+<meta property="og:description" content="Where Moonlit Meets Magic. Local woman-owned crystal &amp; metaphysical shop on W Sahara Ave, Las Vegas. Crystals, candles, incense, tarot, Reiki &amp; energy healing.">
+<meta property="og:type" content="business.business">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cinzel+Decorative:wght@400;700&family=Pinyon+Script&family=Spectral:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== TOKENS ===== */
+:root{
+  --ink:       #000000;
+  --ink-mid:   #06030f;
+  --violet:    #0d0820;
+  --violet-mid:#180e38;
+  --amethyst:  #251550;
+  --amethyst-soft:#321e6e;
+  --purple-glow:rgba(90,50,180,0.22);
+  --lavender:  #a080d8;
+  --lilac:     #c9b8ef;
+  --gold:      #d4a84b;
+  --gold-soft: #edd98a;
+  --rose:      #c07898;
+  --moon:      #f0eaf8;
+  --moon-dim:  #c5b8dc;
+  --line-gold: rgba(212,168,75,0.28);
+  --line-purp: rgba(160,128,216,0.25);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+  background:var(--ink);
+  color:var(--moon);
+  font-family:'Spectral', serif;
+  font-weight:300;
+  line-height:1.75;
+  overflow-x:hidden;
+}
+
+
+
+
+h1,h2,h3,h4{
+  font-family:'Pinyon Script', cursive;
+  font-weight:400;
+  letter-spacing:0.01em;
+  color:var(--moon);
+}
+
+.display{
+  font-family:'Cinzel Decorative', serif;
+}
+
+.eyebrow{
+  font-family:'Jost', sans-serif;
+  font-size:0.68rem;
+  letter-spacing:0.38em;
+  text-transform:uppercase;
+  color:var(--lavender);
+  font-weight:500;
+  display:block;
+}
+
+a{color:var(--gold-soft); text-decoration:none;}
+img{display:block; max-width:100%;}
+
+/* ===== ATMOSPHERIC ACCENTS (purple radial glow over logo) ===== */
+body::before{
+  content:"";
+  position:fixed; inset:0;
+  background:
+    radial-gradient(ellipse 55% 45% at 15% 10%, rgba(80,30,160,0.18), transparent),
+    radial-gradient(ellipse 45% 35% at 85% 80%, rgba(60,20,130,0.15), transparent);
+  pointer-events:none;
+  z-index:0;
+}
+
+
+/* ===== LOGO BACKGROUND ===== */
+.logo-bg{
+  position:fixed;
+  top:0; left:0; right:0; bottom:0;
+  z-index:0;
+  pointer-events:none;
+  background:
+    url('images/IMG_8708.jpg') center center / contain no-repeat,
+    #000;
+  opacity:0.55;
+  animation:logoBreath 9s ease-in-out infinite;
+}
+@keyframes logoBreath{
+  0%,100%{ opacity:0.50; }
+  50%    { opacity:0.60; }
+}
+
+.stars{
+  position:fixed; inset:0; z-index:1; pointer-events:none; overflow:hidden;
+}
+.star{
+  position:absolute;
+  background:white;
+  border-radius:50%;
+  animation:flicker var(--dur,10s) ease-in-out infinite var(--del,0s);
+  opacity:0;
+}
+@keyframes flicker{
+  0%   { opacity:0;              transform:scale(0.5); }
+  15%  { opacity:var(--op,0.6);  transform:scale(1); }
+  30%  { opacity:calc(var(--op,0.6)*0.4); transform:scale(0.8); }
+  45%  { opacity:var(--op,0.6);  transform:scale(1); }
+  70%  { opacity:calc(var(--op,0.6)*0.6); transform:scale(0.9); }
+  85%  { opacity:var(--op,0.6);  transform:scale(1); }
+  100% { opacity:0;              transform:scale(0.5); }
+}
+
+/* ===== MOON PHASE TRACKER ===== */
+.moon-tracker{
+  position:fixed; top:50%; right:18px; transform:translateY(-50%);
+  width:96px; height:96px; z-index:200; pointer-events:none;
+  filter: drop-shadow(0 0 12px rgba(160,128,216,0.5)) drop-shadow(0 0 30px rgba(90,50,180,0.25));
+}
+.moon-tracker svg{ width:100%; height:100%; display:block; }
+@media(max-width:760px){.moon-tracker{display:none;}}
+
+/* ===== LAYOUT ===== */
+.wrap{max-width:1180px; margin:0 auto; padding:0 6vw; position:relative; z-index:3;}
+section{position:relative; z-index:2; padding:7rem 0;}
+
+/* ===== ORNATE DIVIDER ===== */
+.divider{
+  display:flex; align-items:center; gap:1rem;
+  max-width:1180px; margin:0 auto; padding:0 6vw;
+}
+.divider .arm{
+  flex:1; height:1px;
+  background:linear-gradient(90deg, transparent, var(--line-purp) 40%, var(--line-gold) 60%, transparent);
+}
+.divider .orn{
+  display:flex; align-items:center; gap:0.5rem; flex-shrink:0;
+  font-size:0.85rem; color:var(--lavender);
+}
+.divider .orn span{color:var(--gold); font-size:0.7rem;}
+
+/* ===== NAV ===== */
+header{
+  position:fixed; top:0; left:0; right:0; z-index:200;
+  padding:1rem 6vw;
+  display:flex; align-items:center; justify-content:space-between;
+  background:linear-gradient(180deg, rgba(7,4,15,0.95) 0%, rgba(14,8,32,0.7) 70%, transparent);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(90,50,180,0.1);
+}
+.brand{
+  font-family:'Cinzel Decorative', serif;
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:0.06em;
+  color:var(--moon);
+  display:flex; align-items:center; gap:0.5rem;
+}
+.brand .crescent{color:var(--gold); font-size:1rem; display:inline-block;}
+
+nav{display:flex; gap:2rem; font-family:'Jost',sans-serif; font-size:0.73rem; letter-spacing:0.2em; text-transform:uppercase; align-items:center;}
+nav a{color:var(--moon-dim); transition:color 0.2s;}
+nav a:hover{color:var(--lavender);}
+
+/* Sharp angular nav CTA */
+.nav-cta{
+  position:relative;
+  color:var(--gold) !important;
+  padding:0.5rem 1.1rem;
+  font-size:0.68rem;
+  border:1px solid var(--line-gold);
+  clip-path:polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  background:rgba(212,168,75,0.08);
+  transition:background 0.25s, color 0.25s !important;
+}
+.nav-cta:hover{background:var(--gold); color:var(--ink) !important;}
+
+@media(max-width:860px){nav{display:none;}}
+
+/* ===== BUTTONS — angular / faceted ===== */
+.btn{
+  font-family:'Jost',sans-serif;
+  font-size:0.75rem;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  padding:1rem 2.1rem;
+  display:inline-block;
+  position:relative;
+  transition:all 0.25s ease;
+  cursor:pointer;
+}
+/* Primary: solid gold, cut corners */
+.btn-primary{
+  background:var(--gold);
+  color:var(--ink);
+  clip-path:polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+  border:none;
+}
+.btn-primary:hover{
+  background:var(--gold-soft);
+  color:var(--ink);
+}
+/* Ghost: purple-tinted border, clipped same */
+.btn-ghost{
+  color:var(--moon) !important;
+  clip-path:polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+  background:rgba(160,128,216,0.08);
+  outline:1px solid var(--line-purp);
+  outline-offset:-1px;
+}
+.btn-ghost:hover{
+  background:rgba(160,128,216,0.2);
+  color:var(--lilac) !important;
+  outline-color:var(--lavender);
+}
+
+.hero-ctas{display:flex; gap:1.2rem; flex-wrap:wrap;}
+
+/* ===== HERO LOGO IMAGE (top of page) ===== */
+.hero-logo-section{
+  padding:0; z-index:2;
+  background:#000;
+  display:flex; justify-content:center; align-items:center;
+  overflow:hidden;
+}
+.hero-logo-img{
+  width:100%; max-width:860px;
+  margin:0 auto;
+  display:block;
+  padding:2rem 4vw;
+}
+
+/* ===== HERO ===== */
+.hero{
+  min-height:100vh;
+  display:flex; align-items:center;
+  padding:9rem 0 5rem;
+  position:relative;
+  background:transparent;
+}
+/* Dark veil over left side for text legibility */
+.hero::before{
+  content:"";
+  position:absolute; inset:0; z-index:1;
+  background:linear-gradient(100deg, rgba(7,4,15,0.78) 0%, rgba(7,4,15,0.55) 45%, transparent 72%);
+  pointer-events:none;
+}
+/* purple vignette pulse on hero */
+.hero::after{
+  content:"";
+  position:absolute; inset:0; z-index:0;
+  background:radial-gradient(ellipse 55% 60% at 70% 40%, rgba(80,30,170,0.18), transparent 70%);
+  pointer-events:none;
+  animation:pulse 6s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{opacity:0.6;} 50%{opacity:1;}}
+
+.hero .wrap{z-index:2;}
+.hero-content{max-width:700px; position:relative;}
+
+.hero .eyebrow{margin-bottom:1.6rem; color:var(--lavender);}
+
+.hero h1{
+  font-family:'Pinyon Script', cursive;
+  font-size:clamp(4.5rem, 11vw, 9rem);
+  line-height:1.1;
+  font-weight:400;
+  margin-bottom:0.3rem;
+}
+.hero h1 .em{
+  background:linear-gradient(135deg, var(--gold-soft), var(--lavender));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+
+/* decorative line below h1 */
+.hero-rule{
+  width:140px; height:2px; margin:1.6rem 0;
+  background:linear-gradient(90deg, var(--gold), var(--lavender), transparent);
+}
+
+.hero .sub{
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  font-size:1rem;
+  color:var(--moon-dim);
+  max-width:48ch;
+  margin-bottom:2.4rem;
+}
+
+/* ===== WHIMSY FLOATERS ===== */
+.floater{
+  position:absolute; pointer-events:none; opacity:0;
+  animation:drift var(--fd,8s) ease-in-out infinite var(--fdel,0s);
+  font-size:var(--fsz,1.2rem); z-index:1;
+}
+@keyframes drift{
+  0%{opacity:0; transform:translateY(0) rotate(0deg);}
+  20%{opacity:0.35;}
+  80%{opacity:0.2;}
+  100%{opacity:0; transform:translateY(-60px) rotate(20deg);}
+}
+
+/* ===== ABOUT ===== */
+.about{background:linear-gradient(180deg, rgba(7,4,15,0.6) 0%, rgba(14,8,32,0.5) 50%, rgba(7,4,15,0.6) 100%);}
+.about-grid{
+  display:grid; grid-template-columns:1.15fr 1fr;
+  gap:5rem; align-items:center;
+}
+.about-grid h2{
+  font-size:clamp(3rem, 6vw, 5rem);
+  font-style:normal; line-height:1.2;
+  margin:0.8rem 0 1.6rem;
+}
+.about-grid p{color:var(--moon-dim); font-size:1.02rem; margin-bottom:1.1rem;}
+.about-grid p strong{color:var(--moon); font-weight:500;}
+
+/* ornate photo frame */
+.about-photo{
+  position:relative;
+  border-radius:2px;
+  overflow:visible;
+}
+.about-photo .frame-img{
+  width:100%; border-radius:2px; overflow:hidden;
+  border:1px solid var(--line-purp);
+  box-shadow:0 0 50px rgba(80,30,160,0.35), 0 0 100px rgba(80,30,160,0.1);
+  position:relative;
+}
+.about-photo .frame-img img{
+  width:100%; display:block;
+  object-fit:cover; object-position:center 25%;
+  max-height:520px;
+}
+.about-photo .frame-img::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg, transparent 50%, rgba(14,8,32,0.65));
+}
+/* corner filigree */
+.about-photo .corner{
+  position:absolute; width:28px; height:28px;
+  border-color:var(--gold); border-style:solid; opacity:0.7;
+  z-index:3;
+}
+.about-photo .corner.tl{top:-6px; left:-6px; border-width:2px 0 0 2px;}
+.about-photo .corner.tr{top:-6px; right:-6px; border-width:2px 2px 0 0;}
+.about-photo .corner.bl{bottom:-6px; left:-6px; border-width:0 0 2px 2px;}
+.about-photo .corner.br{bottom:-6px; right:-6px; border-width:0 2px 2px 0;}
+.about-photo .caption{
+  position:absolute; bottom:1rem; left:1.2rem;
+  font-family:'Jost',sans-serif; font-size:0.7rem;
+  letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--gold-soft); z-index:4;
+}
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr; gap:3rem;}
+  .about-grid .about-photo{order:-1;}
+}
+
+/* ===== OFFERINGS ===== */
+.offerings{background:linear-gradient(180deg, rgba(7,4,15,0.7) 0%, rgba(22,13,48,0.55) 50%, rgba(14,8,32,0.7) 100%);}
+.offerings-head{text-align:center; max-width:700px; margin:0 auto 4rem;}
+.offerings-head h2{font-size:clamp(3rem,6.5vw,5.5rem); font-style:normal; margin-top:0.8rem;}
+.offerings-head p{color:var(--moon-dim); margin-top:1rem; font-size:1rem;}
+
+.offer-grid{
+  display:grid; grid-template-columns:repeat(3,1fr);
+  gap:1.4rem;
+}
+.offer-card{
+  background:linear-gradient(145deg, rgba(45,27,96,0.28), rgba(22,13,48,0.35));
+  backdrop-filter:blur(6px);
+  border:1px solid var(--line-purp);
+  padding:0 2rem 2rem;
+  overflow:hidden;
+  position:relative;
+  transition:transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  clip-path:polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+.offer-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 40px rgba(80,30,160,0.4), 0 0 20px rgba(80,30,160,0.15);
+  border-color:var(--lavender);
+}
+/* cut-corner accent line */
+.offer-card::before{
+  content:"";
+  position:absolute; top:0; right:0;
+  width:18px; height:18px;
+  background:linear-gradient(225deg, var(--lavender) 0%, var(--amethyst-soft) 100%);
+  clip-path:polygon(100% 0, 0 0, 100% 100%);
+}
+.offer-card .mark{
+  display:block;
+  width:100%; height:160px;
+  margin:-2.6rem -2rem 1.4rem -2rem;
+  width:calc(100% + 4rem);
+  overflow:hidden;
+  position:relative;
+}
+.offer-card .mark img{
+  width:100%; height:100%;
+  object-fit:cover;
+  filter:saturate(0.85) brightness(0.75);
+  transition:transform 0.6s ease, filter 0.4s ease;
+}
+.offer-card:hover .mark img{
+  transform:scale(1.06);
+  filter:saturate(1.05) brightness(0.9);
+}
+.offer-card .mark::after{
+  content:"";
+  position:absolute; inset:0;
+  background:linear-gradient(180deg, transparent 40%, rgba(14,8,32,0.85) 100%);
+}
+
+.offer-card h3{
+  font-size:1.9rem; font-style:normal;
+  margin-bottom:0.7rem; color:var(--lilac);
+  line-height:1.2;
+}
+.offer-card p{color:var(--moon-dim); font-size:0.93rem; line-height:1.7;}
+@media(max-width:860px){.offer-grid{grid-template-columns:1fr;}}
+
+/* ===== GALLERY ===== */
+.gallery{background:rgba(14,8,32,0.55);}
+.gallery-head{text-align:center; max-width:680px; margin:0 auto 3.5rem;}
+.gallery-head h2{font-size:clamp(3rem,6vw,5rem); font-style:normal; margin-top:0.8rem;}
+.gallery-head p{color:var(--moon-dim); margin-top:1rem;}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-template-rows:repeat(2,230px);
+  gap:0.8rem;
+}
+.gallery-grid figure{
+  position:relative; overflow:hidden;
+  border:1px solid var(--line-purp);
+}
+.gallery-grid img{
+  width:100%; height:100%; object-fit:cover;
+  transition:transform 0.7s ease, filter 0.5s ease;
+  filter:saturate(0.85) brightness(0.88);
+}
+.gallery-grid figure:hover img{
+  transform:scale(1.07);
+  filter:saturate(1.1) brightness(1.05);
+}
+/* purple overlay shimmer on hover */
+.gallery-grid figure::before{
+  content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(135deg, rgba(80,30,160,0.3), rgba(40,10,90,0.1));
+  opacity:0; transition:opacity 0.4s ease;
+}
+.gallery-grid figure:hover::before{opacity:1;}
+.gallery-grid figcaption{
+  position:absolute; bottom:0; left:0; right:0; z-index:2;
+  padding:1rem 1.1rem 0.8rem;
+  background:linear-gradient(180deg, transparent, rgba(7,4,15,0.88));
+  font-family:'Jost',sans-serif; font-size:0.67rem;
+  letter-spacing:0.2em; text-transform:uppercase;
+  color:var(--lavender); opacity:0;
+  transform:translateY(5px);
+  transition:opacity 0.4s ease, transform 0.4s ease;
+}
+.gallery-grid figure:hover figcaption{opacity:1; transform:translateY(0);}
+
+.g-a{grid-column:1/3; grid-row:1/3;}
+.g-b{grid-column:3/5; grid-row:1;}
+.g-c{grid-column:3/4; grid-row:2;}
+.g-d{grid-column:4/5; grid-row:2;}
+@media(max-width:860px){
+  .gallery-grid{grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(3,200px);}
+  .g-a{grid-column:1/3; grid-row:1;}
+  .g-b{grid-column:1/3; grid-row:2;}
+  .g-c{grid-column:1/2; grid-row:3;}
+  .g-d{grid-column:2/3; grid-row:3;}
+}
+
+/* ===== QUOTE STRIP ===== */
+.strip{
+  background:linear-gradient(135deg, rgba(22,13,48,0.5) 0%, rgba(45,27,96,0.45) 50%, rgba(33,20,73,0.5) 100%);
+  backdrop-filter:blur(4px);
+  border-top:1px solid var(--line-purp);
+  border-bottom:1px solid var(--line-purp);
+  text-align:center; padding:6rem 0; position:relative; overflow:hidden;
+}
+.strip::before{
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(ellipse 60% 80% at 50% 50%, rgba(160,128,216,0.12), transparent);
+  pointer-events:none;
+}
+.strip blockquote{
+  font-family:'Pinyon Script', cursive;
+  font-size:clamp(2.4rem, 5vw, 4.2rem);
+  color:var(--moon); max-width:900px; margin:0 auto 1.4rem;
+  line-height:1.5; position:relative; z-index:1;
+}
+.strip .quote-mark{
+  font-family:'Cormorant Garamond', serif;
+  font-size:5rem; line-height:0.5;
+  color:var(--lavender); opacity:0.35;
+  display:block; margin-bottom:1rem;
+}
+.strip cite{
+  font-family:'Jost',sans-serif; font-size:0.72rem;
+  letter-spacing:0.28em; text-transform:uppercase;
+  color:var(--gold); font-style:normal; position:relative; z-index:1;
+}
+
+/* ===== VISIT ===== */
+.visit{background:linear-gradient(180deg, rgba(14,8,32,0.55) 0%, rgba(7,4,15,0.6) 100%);}
+.visit-grid{display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start;}
+.visit-grid h2{font-size:clamp(3rem,6vw,5rem); font-style:normal; margin:0.8rem 0 1.6rem;}
+.visit-grid>div>p{color:var(--moon-dim); font-size:1rem;}
+
+.info-list{list-style:none; margin-top:2rem;}
+.info-list li{
+  display:flex; gap:1.2rem;
+  padding:1.2rem 0; border-top:1px solid var(--line-purp);
+  font-family:'Jost',sans-serif; font-size:0.93rem;
+}
+.info-list li:last-child{border-bottom:1px solid var(--line-purp);}
+.info-list .label{
+  flex:0 0 100px; color:var(--lavender);
+  font-size:0.66rem; letter-spacing:0.25em;
+  text-transform:uppercase; padding-top:0.15rem;
+}
+.info-list .value{color:var(--moon); font-weight:300; line-height:1.75;}
+.info-list .value a{color:var(--moon);}
+.info-list .value a:hover{color:var(--lavender);}
+
+.map-wrap{
+  border:1px solid var(--line-purp);
+  padding:4px;
+  background:var(--violet);
+  box-shadow:0 0 40px rgba(80,30,160,0.3);
+  position:relative;
+}
+.map-wrap::before{
+  content:"☽  MoonLit Magic  ☾";
+  position:absolute; top:-1.4rem; left:50%; transform:translateX(-50%);
+  font-family:'Jost',sans-serif; font-size:0.62rem;
+  letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--lavender); white-space:nowrap;
+}
+.map-frame{
+  aspect-ratio:1/1;
+  filter:invert(0.9) hue-rotate(195deg) contrast(0.8) saturate(0.65) brightness(0.85);
+}
+.map-frame iframe{width:100%; height:100%; border:0; display:block;}
+@media(max-width:900px){
+  .visit-grid{grid-template-columns:1fr; gap:3.5rem;}
+}
+
+/* ===== FOOTER ===== */
+footer{
+  padding:5rem 0 3rem; text-align:center;
+  border-top:1px solid var(--line-purp);
+  background:linear-gradient(180deg, rgba(7,4,15,0.55) 0%, rgba(14,8,32,0.6) 100%);
+  backdrop-filter:blur(4px);
+}
+.footer-logo{
+  font-family:'Cinzel Decorative', serif;
+  font-size:1.5rem; font-weight:700;
+  letter-spacing:0.06em; color:var(--moon);
+  margin-bottom:0.8rem; display:flex;
+  align-items:center; justify-content:center; gap:0.6rem;
+}
+.footer-logo .crescent{color:var(--gold);}
+.footer-tagline{
+  font-family:'Pinyon Script', cursive;
+  font-size:2.2rem;
+  color:var(--moon-dim); margin-bottom:2rem;
+}
+.footer-social{
+  font-family:'Jost',sans-serif;
+  font-size:0.75rem; letter-spacing:0.25em;
+  text-transform:uppercase; margin-bottom:2.5rem;
+}
+.footer-social a{
+  color:var(--lavender);
+  border-bottom:1px solid var(--line-purp);
+  padding-bottom:2px;
+  transition:color 0.2s, border-color 0.2s;
+}
+.footer-social a:hover{color:var(--gold); border-color:var(--gold);}
+.footer-fine{
+  font-family:'Jost',sans-serif;
+  font-size:0.68rem; letter-spacing:0.1em;
+  color:rgba(197,184,220,0.3);
+}
+.footer-glyphs{
+  font-size:1.1rem; margin-bottom:2rem;
+  color:var(--lavender); opacity:0.5; letter-spacing:0.6em;
+}
+
+/* ===== ACCESSIBILITY ===== */
+a:focus-visible, button:focus-visible{outline:2px solid var(--lavender); outline-offset:3px;}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
+}
+</style>
+</head>
+<body>
+
+<!-- Stars canvas -->
+<div class="stars" id="starsEl" aria-hidden="true"></div>
+
+<!-- Logo background -->
+<div class="logo-bg" aria-hidden="true"></div>
+
+<!-- Moon phase scroll tracker -->
+<div class="moon-tracker" aria-hidden="true">
+  <svg id="moonPhaseSvg" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <clipPath id="moonClip">
+        <circle cx="48" cy="48" r="44"/>
+      </clipPath>
+    </defs>
+    <!-- Dark side of moon (unlit face) -->
+    <circle cx="48" cy="48" r="44" fill="#1a1030" stroke="rgba(160,128,216,0.4)" stroke-width="1.2"/>
+    <!-- The illuminated phase shape — drawn by JS -->
+    <path id="moonPhaseShape" fill="#e8dff5" clip-path="url(#moonClip)"/>
+    <!-- Subtle crater texture overlay -->
+    <circle cx="36" cy="38" r="5" fill="none" stroke="rgba(100,80,150,0.15)" stroke-width="1" clip-path="url(#moonClip)"/>
+    <circle cx="58" cy="55" r="3.5" fill="none" stroke="rgba(100,80,150,0.12)" stroke-width="1" clip-path="url(#moonClip)"/>
+    <circle cx="44" cy="60" r="2.5" fill="none" stroke="rgba(100,80,150,0.1)" stroke-width="0.8" clip-path="url(#moonClip)"/>
+    <!-- Limb glow ring -->
+    <circle cx="48" cy="48" r="44" fill="none" stroke="rgba(200,180,255,0.2)" stroke-width="2"/>
+  </svg>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="brand"><span class="crescent">☾</span> MoonLit Magic</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#offerings">Offerings</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit</a>
+    <a href="tel:+17028580575" class="nav-cta">(702) 858-0575</a>
+  </nav>
+</header>
+
+<!-- ===== HERO LOGO IMAGE ===== -->
+<section class="hero-logo-section" id="top">
+  <img src="images/IMG_8708.jpg" class="hero-logo-img" alt="MoonLit Magic — Metaphysical Store, Las Vegas">
+</section>
+
+<!-- ===== HERO TEXT ===== -->
+<section class="hero">
+  <!-- whimsy floaters -->
+  <span class="floater" style="--fd:9s;--fdel:0s;--fsz:1.1rem;--op:0.4;top:68%;left:8%;">🕯️</span>
+  <span class="floater" style="--fd:11s;--fdel:2s;--fsz:0.9rem;--op:0.35;top:55%;left:78%;">🦉</span>
+  <span class="floater" style="--fd:7s;--fdel:1s;--fsz:1rem;--op:0.3;top:75%;left:55%;">✨</span>
+  <span class="floater" style="--fd:13s;--fdel:3s;--fsz:0.85rem;--op:0.3;top:60%;left:30%;">🌿</span>
+
+  <div class="wrap">
+    <div class="hero-content">
+      <span class="eyebrow">✦ Local · Woman-Owned · Las Vegas, Nevada ✦</span>
+      <h1>Where the <span class="em">Moonlight</span><br>Meets Magic</h1>
+      <div class="hero-rule"></div>
+      <p class="sub">
+        MoonLit Magic is a metaphysical crystal shop on West Sahara Avenue — hand-selecting
+        ethically sourced crystals, candles, incense, tarot &amp; oracle decks, herbs, and
+        spiritual books, with Reiki healing and energy sessions for every step of your journey.
+      </p>
+      <div class="hero-ctas">
+        <a href="#visit" class="btn btn-primary">Plan Your Visit</a>
+        <a href="#offerings" class="btn btn-ghost">Explore Offerings</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="arm"></div><div class="orn"><span>✦</span>☽<span>✦</span></div><div class="arm"></div></div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">🌙 Our Story</span>
+      <h2>A grounded space for magic, intention &amp; self‑discovery</h2>
+      <p>
+        Tucked into <strong>4119 W Sahara Ave</strong>, MoonLit Magic was founded to give Las Vegas
+        a metaphysical sanctuary — not a souvenir stand. Every crystal, candle, and oracle deck on
+        our shelves is chosen with intention, ethically sourced, and gathered to support practitioners
+        at any stage of their spiritual path.
+      </p>
+      <p>
+        Whether you're picking out your first piece of rose quartz or returning for a tarot reading
+        and Reiki session, our team is here to guide you. <strong>Classes and workshops</strong>
+        are coming soon — follow us on Instagram for dates and details.
+      </p>
+      <p>
+        As a local, woman-owned business, we're proud to be part of the growing metaphysical and
+        witchy community in Las Vegas, Nevada — just minutes from the Strip.
+      </p>
+    </div>
+    <div class="about-photo">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+      <div class="frame-img">
+        <img src="images/owner_shop.jpg" alt="MoonLit Magic owner inside the Las Vegas crystal shop surrounded by crystals, candles, and cascading floral decor">
+        <span class="caption">MoonLit Magic · Las Vegas, NV</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="arm"></div><div class="orn"><span>✦</span>🕯️<span>✦</span></div><div class="arm"></div></div>
+
+<!-- ===== OFFERINGS ===== -->
+<section class="offerings" id="offerings">
+  <div class="wrap">
+    <div class="offerings-head">
+      <span class="eyebrow">✨ What We Offer</span>
+      <h2>Crystals, candles &amp; ceremony — all in one place</h2>
+      <p>
+        Our Las Vegas crystal shop carries everything you need to build an altar, start a
+        practice, or simply bring more intention into your home.
+      </p>
+    </div>
+    <div class="offer-grid">
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_crystals.jpg" alt="Crystal and selenite display at MoonLit Magic"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Crystals &amp; Stones</h3>
+        <p>Ethically sourced crystal points, clusters, spheres, and carved hearts — from
+        everyday favorites like rose quartz and selenite to rare specimens for serious collectors.</p>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_candles.jpg" alt="Antique candelabra and crystal display at MoonLit Magic"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Candles &amp; Incense</h3>
+        <p>Intention candles, resins, palo santo, and incense to cleanse your space, set the
+        mood, and support rituals at home or on your altar.</p>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_tarot.jpg" alt="Tarot readings corner at MoonLit Magic Las Vegas"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Tarot &amp; Oracle Decks</h3>
+        <p>A curated wall of tarot and oracle decks alongside spiritual books for beginners
+        and seasoned readers alike, plus tarot readings by appointment.</p>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_tools.jpg" alt="Mother Earth statue and witchy tools at MoonLit Magic"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Witchy Tools &amp; Herbs</h3>
+        <p>Altar tools, herbs, and ritual supplies to support spellwork, manifestation, and
+        seasonal celebrations — thoughtfully stocked for every tradition.</p>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_reiki.jpg" alt="Pyrite heart crystal held in hands at MoonLit Magic"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Reiki &amp; Energy Healing</h3>
+        <p>One-on-one Reiki and energy healing sessions designed to help you release, restore,
+        and reconnect — book in-store or by phone.</p>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="mark"><img src="images/card_classes.jpg" alt="MoonLit Magic owner in shop ready to guide your journey"></div>
+        <div style="padding-top:1.4rem;">
+        <h3>Classes &amp; Workshops</h3>
+        <p>New community workshops on crystals, tarot, and energy work launching soon.
+        Follow @moonlitmagiclv on Instagram to be the first to know.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="arm"></div><div class="orn"><span>✦</span>🦉<span>✦</span></div><div class="arm"></div></div>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="gallery-head">
+      <span class="eyebrow">✨ Inside the Shop</span>
+      <h2>Step into MoonLit Magic</h2>
+      <p>A peek inside our Las Vegas metaphysical shop — crystal displays, tarot corners, and a few of our favorite finds.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="g-a">
+        <img src="images/crystal_ball.jpg" alt="Crystal ball and selenite altar display surrounded by crystals at MoonLit Magic Las Vegas">
+        <figcaption>The Divination Table</figcaption>
+      </figure>
+      <figure class="g-b">
+        <img src="images/mother_earth_statue.jpg" alt="Mother Earth statue and fairy figurine surrounded by crystals and flowers">
+        <figcaption>Mother Earth Corner</figcaption>
+      </figure>
+      <figure class="g-c">
+        <img src="images/heart_stone.jpg" alt="Hand holding a pyrite heart-shaped crystal at MoonLit Magic">
+        <figcaption>Pyrite Heart</figcaption>
+      </figure>
+      <figure class="g-d">
+        <img src="images/piano_vintage.jpg" alt="Antique J. Taber Fitzgerald piano decorated with crystals inside MoonLit Magic">
+        <figcaption>The Opera House Piano</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUOTE STRIP ===== -->
+<section class="strip">
+  <div class="wrap">
+    <span class="quote-mark">"</span>
+    <blockquote>
+      We hand-pick a selection of ethically sourced crystals, candles, incense, witchy
+      tools, tarot and oracle decks, spiritual books, and herbs to support your journey —
+      whether you're just beginning or deepening your practice.
+    </blockquote>
+    <cite>✦ The MoonLit Magic Promise ✦</cite>
+  </div>
+</section>
+
+<!-- ===== VISIT ===== -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <span class="eyebrow">🌙 Find Us</span>
+      <h2>Find your way to MoonLit Magic</h2>
+      <p>
+        We're located on West Sahara Avenue in Las Vegas, Nevada — a short drive from the
+        Strip with parking right outside. Stop in to browse crystals, shop candles &amp; incense,
+        or book a tarot or Reiki appointment in person.
+      </p>
+      <ul class="info-list">
+        <li>
+          <span class="label">Address</span>
+          <span class="value">4119 W Sahara Ave<br>Las Vegas, NV 89102</span>
+        </li>
+        <li>
+          <span class="label">Phone</span>
+          <span class="value"><a href="tel:+17028580575">(702) 858-0575</a></span>
+        </li>
+        <li>
+          <span class="label">Hours</span>
+          <span class="value">
+            Mon – Sat: 10:00 AM – 7:00 PM<br>
+            Sunday: 10:00 AM – 7:00 PM<br>
+            <em style="opacity:0.6;font-size:0.85em;">Hours may vary on holidays — call ahead.</em>
+          </span>
+        </li>
+        <li>
+          <span class="label">Instagram</span>
+          <span class="value">
+            <a href="https://instagram.com/moonlitmagiclv" target="_blank" rel="noopener">@moonlitmagiclv</a>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <div class="map-wrap">
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=4119+W+Sahara+Ave,+Las+Vegas,+NV+89102&output=embed"
+            title="Map — MoonLit Magic, 4119 W Sahara Ave, Las Vegas NV"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-glyphs">🕯️ ✦ ☽ ✦ 🦉 ✦ ☾ ✦ 🕯️</div>
+    <div class="footer-logo"><span class="crescent">☾</span> MoonLit Magic</div>
+    <p class="footer-tagline">Where Moonlit Meets Magic · Las Vegas, Nevada</p>
+    <p class="footer-social"><a href="https://instagram.com/moonlitmagiclv" target="_blank" rel="noopener">@MOONLITMAGICLV</a></p>
+    <p class="footer-fine">&copy; 2026 MoonLit Magic &nbsp;·&nbsp; 4119 W Sahara Ave, Las Vegas, NV 89102 &nbsp;·&nbsp; (702) 858-0575</p>
+  </div>
+</footer>
+
+<script>
+/* ---- Starfield ---- */
+(function(){
+  const el = document.getElementById('starsEl');
+
+  // Regular small/medium twinkling stars
+  const count = 180;
+  for(let i=0;i<count;i++){
+    const s = document.createElement('div');
+    s.className='star';
+    const sz = Math.random()*2.2+0.4;
+    const hue = Math.random() > 0.85 ? `rgba(200,180,255,1)` : `white`;
+    s.style.cssText=`
+      width:${sz}px; height:${sz}px;
+      top:${Math.random()*100}%;
+      left:${Math.random()*100}%;
+      background:${hue};
+      --dur:${7+Math.random()*11}s;
+      --del:${Math.random()*14}s;
+      --op:${0.35+Math.random()*0.55};
+    `;
+    el.appendChild(s);
+  }
+
+  // Larger glowing orb-stars
+  for(let i=0;i<18;i++){
+    const s = document.createElement('div');
+    s.className='star';
+    const sz = 3+Math.random()*4;
+    s.style.cssText=`
+      width:${sz}px; height:${sz}px;
+      top:${Math.random()*100}%;
+      left:${Math.random()*100}%;
+      background:white;
+      box-shadow:0 0 ${sz*2}px ${sz}px rgba(180,160,255,0.4), 0 0 ${sz*4}px rgba(200,180,255,0.15);
+      --dur:${10+Math.random()*10}s;
+      --del:${Math.random()*16}s;
+      --op:${0.4+Math.random()*0.45};
+    `;
+    el.appendChild(s);
+  }
+
+  // 4-pointed sparkle crosses (CSS cross shape)
+  const sparklePositions = [
+    [8,12],[22,68],[45,5],[61,88],[78,22],[90,55],[35,40],[15,82],[70,10],[50,95],[88,78],[5,50]
+  ];
+  sparklePositions.forEach(([top,left])=>{
+    const wrap = document.createElement('div');
+    wrap.style.cssText=`
+      position:absolute;
+      top:${top}%; left:${left}%;
+      width:16px; height:16px;
+      z-index:1; pointer-events:none;
+      animation:flicker ${8+Math.random()*9}s ease-in-out infinite ${Math.random()*12}s;
+      --op:${0.35+Math.random()*0.35};
+      opacity:0;
+    `;
+    wrap.innerHTML=`<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+      <path d="M8 0 L9 7 L16 8 L9 9 L8 16 L7 9 L0 8 L7 7 Z" fill="rgba(220,200,255,0.7)"/>
+    </svg>`;
+    el.appendChild(wrap);
+  });
+})();
+
+/* ---- Moon phase scroll tracker — accurate lunar geometry ---- */
+(function(){
+  const shape = document.getElementById('moonPhaseShape');
+  const R = 44; // moon radius, matches SVG circle
+  const cx = 48, cy = 48; // center
+
+  function moonPhasePath(pct) {
+    // pct: 0 = new moon, 0.25 = first quarter, 0.5 = full, 0.75 = last quarter, 1 = new
+    // We draw the illuminated limb as a shape composed of two arcs:
+    // - One arc traces the outer edge of the lit side (always a semicircle)
+    // - One arc traces the terminator (an ellipse whose x-radius varies 0→R→0)
+    const phase = pct % 1; // 0..1
+
+    if (phase < 0.01) return ''; // new moon — nothing lit
+
+    const isWaxing = phase < 0.5;
+    const normalised = isWaxing ? phase * 2 : (phase - 0.5) * 2; // 0..1 within half-cycle
+
+    // Terminator x-radius: 0 at new/full, R at quarter
+    // cos mapping: at 0→R, at 0.5→0, at 1→R  (but direction flips)
+    const tR = R * Math.abs(Math.cos(normalised * Math.PI));
+
+    // During waxing: lit side is on the LEFT
+    // During waning: lit side is on the RIGHT
+    const litRight = !isWaxing;
+
+    // Outer semicircle: always half the moon disc on the lit side
+    // Top of moon, around lit side, back to bottom
+    const x1 = cx, y1 = cy - R; // top
+    const x2 = cx, y2 = cy + R; // bottom
+
+    // Outer limb arc (large-arc) on the lit side
+    const outerSweep = litRight ? 1 : 0; // clockwise for right, ccw for left
+
+    // Terminator: ellipse with rx=tR, ry=R
+    // At first/third quarter tR≈R (straight line), at new/full tR≈0 (hairline)
+    // sweep direction for terminator: opposite to outer limb when waxing; same when waning
+    const termSweep = litRight ? 0 : 1;
+
+    if (phase > 0.49 && phase < 0.51) {
+      // Full moon — whole circle
+      return `M ${cx} ${cy - R} A ${R} ${R} 0 1 1 ${cx - 0.001} ${cy - R} Z`;
+    }
+
+    // Build path:
+    // 1) Start at top (cx, cy-R)
+    // 2) Outer limb arc (semicircle) to bottom (cx, cy+R) on lit side
+    // 3) Terminator ellipse arc back to top — bows left or right depending on phase
+    const path = [
+      `M ${cx} ${cy - R}`,
+      `A ${R} ${R} 0 0 ${outerSweep} ${cx} ${cy + R}`,
+      `A ${tR.toFixed(2)} ${R} 0 0 ${termSweep} ${cx} ${cy - R}`,
+      `Z`
+    ].join(' ');
+
+    return path;
+  }
+
+  function update() {
+    const scrollTop = window.scrollY;
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? scrollTop / docH : 0;
+    const p = moonPhasePath(pct);
+    shape.setAttribute('d', p || '');
+  }
+
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+<!-- Local Business structured data for SEO -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Store",
+  "name":"MoonLit Magic",
+  "description":"Local woman-owned metaphysical crystal shop in Las Vegas, NV offering ethically sourced crystals, candles, incense, tarot and oracle decks, spiritual books, herbs, energy healing, and Reiki sessions.",
+  "address":{"@type":"PostalAddress","streetAddress":"4119 W Sahara Ave","addressLocality":"Las Vegas","addressRegion":"NV","postalCode":"89102","addressCountry":"US"},
+  "telephone":"+1-702-858-0575",
+  "url":"https://moonlitmagiclv.com",
+  "sameAs":["https://instagram.com/moonlitmagiclv"],
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"19:00"}],
+  "priceRange":"$$"
+}
+</script>
+</body>
+</html>
